@@ -1,0 +1,7 @@
+openai
+gradio
+duckduckgo-search
+requests
+python-dotenv
+pandas
+matplotlib
